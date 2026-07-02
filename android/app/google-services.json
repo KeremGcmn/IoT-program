@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "985927113163",
+    "firebase_url": "https://finalproject-iot-4281f-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "finalproject-iot-4281f",
+    "storage_bucket": "finalproject-iot-4281f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985927113163:android:261120d1321b3c3fb8be4e",
+        "android_client_info": {
+          "package_name": "com.ankararobotics.aircontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2LJX5oIoQ1-Buc7o1xBWvpk8Fw5I7spw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985927113163:android:f04b3b60f4b3a2e4b8be4e",
+        "android_client_info": {
+          "package_name": "com.eralp.atilim.atilim2025_mobil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2LJX5oIoQ1-Buc7o1xBWvpk8Fw5I7spw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

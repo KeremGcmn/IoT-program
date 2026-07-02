@@ -1,0 +1,16 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - lib/dataconnect_generated/**
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  rules:
+    avoid_print: false  # Debug için print kullanımına izin ver
+    prefer_final_fields: false  # Mutable fields için
+    constant_identifier_names: false  # Legacy constant names için
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
